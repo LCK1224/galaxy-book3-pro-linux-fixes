@@ -1,22 +1,5 @@
 # Samsung Galaxy Book3 Pro – Linux Hardware Fixes
 
-This repository serves as a centralized documentation and patch hub for running Linux smoothly on the **Samsung Galaxy Book3 Pro**. Out of the box, certain elements like the quad-speaker setup, keyboard backlight behaviors, and the Secure Device Connection Protocol (SDCP) EgisMOC fingerprint reader require targeted tweaks. 
-
-This guide consolidates the implementation of `libfprint-egismoc-sdcp-fix` and general platform optimizations via `samsung-galaxy-book-linux-fixes`.
-
----
-
-## 📋 Table of Contents
-- [Prerequisites](#-prerequisites)
-- [🛠️ Installation & Setup](#%EF%B8%8F-installation--setup)
-  - [Part 1: EgisMOC Fingerprint Sensor Fix](#part-1-egismoc-fingerprint-sensor-fix)
-  - [Part 2: Audio & Platform Optimizations](#part-2-audio--platform-optimizations)
-- [🧪 Verification & Testing](#-verification--testing)
-- [🔍 Troubleshooting](#-troubleshooting)
-- [🙏 Credits & References](#-credits--references)
-
----
-
 ## 📋 Prerequisites
 
 Before applying the fixes, ensure your system is fully updated and equipped with the necessary build utilities.
